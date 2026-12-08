@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Research Web Page - Final Task</title>
+
+    <style>
+        body {
+            font-family: Arial, Tahoma, sans-serif;
+            background-color: #f5f7fa;
+            color: #222222;
+            line-height: 1.7;
+            margin: 0;
+            padding: 20px;
+        }
+
+        .box {
+            max-width: 800px;
+            margin: 0 auto 20px auto;
+            background-color: #ffffff;
+            padding: 20px 25px;
+            border-radius: 8px;
+            border: 1px solid #dce3ec;
+        }
+
+        h1 {
+            margin-top: 0;
+            color: #1d3557;
+            font-size: 26px;
+        }
+
+        h2 {
+            color: #1d3557;
+            font-size: 20px;
+            margin-top: 0;
+        }
+
+        button {
+            background-color: #1d3557;
+            color: #ffffff;
+            border: none;
+            padding: 10px 18px;
+            border-radius: 6px;
+            font-size: 14px;
+            cursor: pointer;
+            margin-right: 8px;
+        }
+
+        button:hover {
+            background-color: #2b4c7e;
+        }
+
+        #welcomeMsg {
+            margin-top: 15px;
+            font-weight: bold;
+            color: #0b6e4f;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+
+        th, td {
+            border: 1px solid #dce3ec;
+            padding: 10px;
+            text-align: left;
+        }
+
+        th {
+            background-color: #edf2f7;
+        }
+
+        .dark-bg {
+            background-color: #18191a;
+            color: #f0f0f0;
+        }
+
+        .dark-bg .box {
+            background-color: #242526;
+            border-color: #3a3b3c;
+            color: #f0f0f0;
+        }
+
+        .dark-bg h1,
+        .dark-bg h2 {
+            color: #8ab4f8;
+        }
+
+        .dark-bg th {
+            background-color: #303234;
+        }
+
+        footer {
+            max-width: 800px;
+            margin: 20px auto 0 auto;
+            text-align: center;
+            font-size: 14px;
+            color: #555555;
+        }
+
+        .dark-bg footer {
+            color: #bbbbbb;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="box">
+        <h1>Introduction to Information Systems and Web Applications</h1>
+        <p>A brief research overview explaining the core technologies used in modern web development.</p>
+
+        <button id="helloBtn">Welcome Message</button>
+        <button id="bgBtn">Change Background</button>
+
+        <p id="welcomeMsg"></p>
+    </div>
+
+    <div class="box">
+        <h2>1. Overview of Web Applications</h2>
+        <p>
+            Web applications are software programs that run inside a web browser without requiring local installation. They rely on front-end technologies to display content, style layouts, and provide user interaction.
+        </p>
+    </div>
+
+    <div class="box">
+        <h2>2. Core Web Technologies</h2>
+        <table>
+            <tr>
+                <th>Technology</th>
+                <th>Main Role</th>
+            </tr>
+            <tr>
+                <td>HTML</td>
+                <td>Defines the basic structure and content of the web page.</td>
+            </tr>
+            <tr>
+                <td>CSS</td>
+                <td>Controls colors, fonts, spacing, and visual layout.</td>
+            </tr>
+            <tr>
+                <td>JavaScript</td>
+                <td>Adds interactivity and dynamic behavior to the page.</td>
+            </tr>
+        </table>
+    </div>
+
+    <div class="box">
+        <h2>3. Conclusion</h2>
+        <button id="hideBtn">Show / Hide Conclusion</button>
+        <p id="summaryPara">
+            Combining HTML structure, CSS styling, and JavaScript interactivity creates a clean, organized, and user-friendly web page.
+        </p>
+    </div>
+
+    <footer>
+        <p>Prepared by: Raheeq Ahmed | Second Year - Information Systems Department</p>
+    </footer>
+
+    <script>
+        var helloBtn = document.getElementById("helloBtn");
+        var welcomeMsg = document.getElementById("welcomeMsg");
+
+        helloBtn.onclick = function () {
+            welcomeMsg.textContent = "Welcome to my research web page! Thank you for visiting.";
+        };
+
+        var bgBtn = document.getElementById("bgBtn");
+        bgBtn.onclick = function () {
+            document.body.classList.toggle("dark-bg");
+        };
+
+        var hideBtn = document.getElementById("hideBtn");
+        var summaryPara = document.getElementById("summaryPara");
+
+        hideBtn.onclick = function () {
+            if (summaryPara.style.display === "none") {
+                summaryPara.style.display = "block";
+            } else {
+                summaryPara.style.display = "none";
+            }
+        };
+    </script>
+
+</body>
+</html>
